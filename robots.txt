@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-jfl2q1.koi888.xyz/sitemap.xml
